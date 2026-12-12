@@ -46,7 +46,7 @@ L0  背景    星云 + 点阵 + 三维星场 + 尘埃
 
 ## 测量
 
-四项指标定义与阈值见 [code-animation-skill](https://github.com/Shang-en-yee/code-animation-skill)。
+四项指标定义与阈值见 [documentary-engine](https://github.com/Shaun-wei-ly/documentary-engine)。
 
 | 指标 | 初版 | v4 | 参考片 |
 |---|---|---|---|

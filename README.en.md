@@ -46,7 +46,7 @@ Synthesized with numpy, no sample library: D-minor drone, per-shot chords, an 8-
 
 ## Measurement
 
-Metric definitions and thresholds: [code-animation-skill](https://github.com/Shang-en-yee/code-animation-skill).
+Metric definitions and thresholds: [documentary-engine](https://github.com/Shaun-wei-ly/documentary-engine).
 
 | Metric | First version | v4 | Reference |
 |---|---|---|---|
